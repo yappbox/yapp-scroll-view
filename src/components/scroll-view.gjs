@@ -1,7 +1,7 @@
 import Component from '@glimmer/component';
 import { tracked } from '@glimmer/tracking';
 import { action } from '@ember/object';
-import { inject as service } from '@ember/service';
+import { service } from '@ember/service';
 import normalizeWheel from '../utils/normalize-wheel.js';
 import Hammer from 'hammerjs';
 import ZyngaScrollerVerticalRecognizer from '../utils/zynga-scroller-vertical-recognizer.js';
